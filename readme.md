@@ -9,7 +9,7 @@ MySQL Workbench mein relational schema aur Entity-Relationship Diagram (ERD) des
 - **`orders`** (`order_id` PK) $\rightarrow$ **`order_details`** (`order_details_id` PK, `order_id` FK, `pizza_id` FK)
 - **`pizza_types`** (`pizza_type_id` PK) $\rightarrow$ **`pizzas`** (`pizza_id` PK, `pizza_type_id` FK)
 
-!(Dominos ERD)(dominos_schema.png)
+![Dominos ERD](dominos_schema.png)
 
 ## Data Preparation & Cleaning
 - `orders` table mein string-formatted `order_date` aur `order_time` columns ko proper SQL `DATE` aur `TIME` data types mein convert kiya gaya (`STR_TO_DATE`), taaki time-series, hourly aur weekday aggregations accurately run ho sakein.
